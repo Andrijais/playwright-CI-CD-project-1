@@ -6,6 +6,5 @@ test('User can login successfully', async ({ page }) => {
 
   await loginPage.goto();
   await loginPage.login('standard_user', 'secret_sauce');
-  CONSOLE.LOG("TRIAL DATA")
   await expect(page).toHaveURL(/inventory/);
 });
